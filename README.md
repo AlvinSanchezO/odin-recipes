@@ -1,0 +1,1 @@
+This project is my first hands-on website in The Odin Project curriculum. The goal is to practice core HTML concepts by building a main index page that links to a few individual recipes pages.
